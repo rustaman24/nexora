@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NEXORA — independent digital studio building thoughtful websites and digital experiences.">
+  <meta name="theme-color" content="#08090d">
+  <title>NEXORA — Digital experiences, built with intent</title>
+  <style>
+    :root{--bg:#08090d;--panel:#101218;--panel2:#141720;--text:#f4f5f7;--muted:#a0a5b1;--line:rgba(255,255,255,.1);--blue:#8ba8ff;--blue2:#5d7ff0;--orange:#e6a46b;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}button{font:inherit}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:11px;font-size:19px;font-weight:760;letter-spacing:.16em}.mark{width:31px;height:31px;border:1px solid rgba(139,168,255,.65);border-radius:9px;display:grid;place-items:center;color:var(--blue);font-size:17px;letter-spacing:0;box-shadow:0 0 25px rgba(93,127,240,.13)}.links{display:flex;gap:30px;color:#b7bbc5;font-size:13px}.links a:hover{color:white}.nav-cta,.btn{border:1px solid rgba(139,168,255,.55);background:rgba(139,168,255,.1);color:#dce5ff;border-radius:999px;padding:11px 18px;font-size:13px;transition:.2s}.nav-cta:hover,.btn:hover{background:rgba(139,168,255,.2);transform:translateY(-2px)}
+    .hero{padding:112px 0 100px;position:relative;overflow:hidden}.glow{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(75,105,220,.2),transparent 68%);right:-120px;top:-180px;pointer-events:none}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--blue);font-size:11px;text-transform:uppercase;letter-spacing:.2em;font-weight:700}.eyebrow:before{content:"";width:25px;height:1px;background:var(--blue)}h1{font-size:clamp(48px,8vw,94px);line-height:.99;letter-spacing:-.075em;max-width:850px;margin:26px 0 25px;font-weight:650}h1 span{color:var(--blue)}.lead{font-size:17px;color:var(--muted);max-width:560px}.hero-actions{display:flex;gap:13px;align-items:center;margin-top:35px}.btn.primary{background:var(--blue);color:#090b12;border-color:var(--blue);font-weight:700}.btn.secondary{background:transparent;border-color:var(--line);color:#e0e2e8}.hero-foot{display:flex;gap:38px;margin-top:82px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.13em}.hero-foot strong{display:block;color:#f1f2f5;font-size:13px;letter-spacing:0;margin-top:5px}
+    section{padding:82px 0;border-top:1px solid var(--line)}.section-top{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:34px}.kicker{color:var(--blue);font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:700}.section-title{font-size:clamp(32px,5vw,48px);letter-spacing:-.055em;line-height:1.05;margin:10px 0 0}.section-note{max-width:350px;color:var(--muted);font-size:13px}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.service{padding:26px;background:var(--panel);border:1px solid var(--line);border-radius:15px;min-height:205px;transition:.25s}.service:hover,.project:hover{border-color:rgba(139,168,255,.4);transform:translateY(-3px)}.num{color:var(--blue);font-size:11px;letter-spacing:.12em}.service h3{font-size:19px;margin:28px 0 9px;letter-spacing:-.03em}.service p{font-size:13px;color:var(--muted);margin:0;max-width:290px}
+    .projects{display:grid;grid-template-columns:1fr 1fr;gap:16px}.project{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.25s}.visual{height:245px;position:relative;overflow:hidden;background:linear-gradient(135deg,#151a29,#0c0e14)}.visual:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 25%,rgba(117,147,255,.23),transparent 45%)}.mock{position:absolute;z-index:1;inset:32px 38px 0;border:1px solid rgba(255,255,255,.16);border-bottom:0;border-radius:10px 10px 0 0;background:rgba(8,10,16,.82);padding:16px;box-shadow:0 15px 60px #0008}.mockbar{height:5px;width:35%;background:#738ff5;border-radius:5px;margin-bottom:18px}.mockline{height:7px;width:70%;background:#ffffff20;border-radius:4px;margin:9px 0}.mockline.short{width:42%}.mockbox{height:75px;margin-top:20px;border-radius:6px;background:linear-gradient(120deg,#27355e,#151b2a)}.project:nth-child(2) .visual{background:linear-gradient(135deg,#241b19,#111014)}.project:nth-child(2) .mockbar{background:var(--orange)}.project:nth-child(2) .mockbox{background:linear-gradient(120deg,#5c392a,#1b1718)}.project:nth-child(3) .visual{background:linear-gradient(135deg,#17251f,#0b1010)}.project:nth-child(3) .mockbar{background:#8ac7a5}.project:nth-child(3) .mockbox{background:linear-gradient(120deg,#315343,#121d19)}.project:nth-child(4) .visual{background:linear-gradient(135deg,#201a30,#0d0d15)}.project:nth-child(4) .mockbar{background:#c5a5f4}.project-info{padding:20px 21px}.project-info small{color:var(--muted);font-size:10px;letter-spacing:.14em;text-transform:uppercase}.project-info h3{margin:6px 0 0;font-size:18px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-copy p{color:var(--muted);font-size:15px;max-width:510px}.principles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.principle{background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:12px}.principle strong{display:block;font-size:14px;margin-bottom:5px}.principle span{font-size:12px;color:var(--muted)}
+    .contact{background:linear-gradient(120deg,#111725,#0d1018);border:1px solid rgba(139,168,255,.2);border-radius:20px;padding:48px;display:flex;align-items:center;justify-content:space-between;gap:30px}.contact h2{font-size:clamp(32px,5vw,52px);letter-spacing:-.06em;line-height:1.05;margin:10px 0}.contact p{color:var(--muted);font-size:14px;max-width:430px}.footer{padding:27px 0 38px;display:flex;justify-content:space-between;gap:20px;color:#777d89;font-size:11px}.footer .brand{font-size:14px;color:#e8eaf0}.footer-links{display:flex;gap:20px}
+    @media(max-width:760px){.wrap{width:min(100% - 34px,var(--max))}.nav{height:70px}.links{display:none}.hero{padding:83px 0 65px}.hero-foot{gap:20px;flex-wrap:wrap;margin-top:60px}.services{grid-template-columns:1fr}.service{min-height:170px}.projects{grid-template-columns:1fr}.visual{height:215px}.section-top{display:block}.section-note{margin-top:15px}.about{grid-template-columns:1fr;gap:28px}.contact{padding:30px;display:block}.contact .btn{display:inline-block;margin-top:12px}.footer{display:block}.footer-links{margin-top:15px}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#home" aria-label="NEXORA home"><span class="mark">N</span>NEXORA</a>
+    <nav class="links" aria-label="Main navigation"><a href="#services">Services</a><a href="#work">Selected work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="nav-cta" href="#contact">Start a project ↗</a>
+  </header>
+  <main>
+    <div class="wrap hero" id="home">
+      <div class="glow"></div>
+      <div class="eyebrow">Independent digital studio</div>
+      <h1>Digital experiences.<br><span>Built with intent.</span></h1>
+      <p class="lead">NEXORA partners with ambitious people and businesses to create thoughtful websites, clear digital identities and experiences that move ideas forward.</p>
+      <div class="hero-actions"><a class="btn primary" href="#work">Explore our work ↗</a><a class="btn secondary" href="#services">What we do</a></div>
+      <div class="hero-foot"><div>01 <strong>Strategy first</strong></div><div>02 <strong>Design with purpose</strong></div><div>03 <strong>Built to perform</strong></div></div>
+    </div>
+    <section id="services"><div class="wrap">
+      <div class="section-top"><div><div class="kicker">Capabilities / 01</div><h2 class="section-title">What we bring<br>to the table.</h2></div><p class="section-note">From the first idea to the final interaction, every detail has a job to do.</p></div>
+      <div class="services">
+        <article class="service"><span class="num">01 / DIGITAL DESIGN</span><h3>Web design</h3><p>Distinctive, intuitive interfaces that make your brand feel clear, confident and memorable.</p></article>
+        <article class="service"><span class="num">02 / DEVELOPMENT</span><h3>Website development</h3><p>Responsive, fast and reliable websites built around your goals and your audience.</p></article>
+        <article class="service"><span class="num">03 / E-COMMERCE</span><h3>Online stores</h3><p>Commerce experiences that make discovering products and checking out feel effortless.</p></article>
+        <article class="service"><span class="num">04 / OPTIMIZATION</span><h3>Website redesign</h3><p>A sharper visual system, better structure and a more effective experience for your visitors.</p></article>
+        <article class="service"><span class="num">05 / VISIBILITY</span><h3>SEO foundations</h3><p>Technical and on-page essentials that help search engines understand your website.</p></article>
+        <article class="service"><span class="num">06 / CONTINUITY</span><h3>Support & care</h3><p>Ongoing updates, maintenance and improvements to keep your digital presence in shape.</p></article>
+      </div>
+    </div></section>
+    <section id="work"><div class="wrap">
+      <div class="section-top"><div><div class="kicker">Selected work / 02</div><h2 class="section-title">A space for work<br>that speaks.</h2></div><p class="section-note">A preview layout for your future case studies. Replace these concept tiles with real client projects as they launch.</p></div>
+      <div class="projects">
+        <article class="project"><div class="visual"><div class="mock"><div class="mockbar"></div><div class="mockline"></div><div class="mockline short"></div><div class="mockbox"></div></div></div><div class="project-info"><small>Concept project / Web design</small><h3>Digital presence — Project 01</h3></div></article>
+        <article class="project"><div class="visual"><div class="mock"><div class="mockbar"></div><div class="mockline"></div><div class="mockline short"></div><div class="mockbox"></div></div></div><div class="project-info"><small>Concept project / E-commerce</small><h3>Online experience — Project 02</h3></div></article>
+        <article class="project"><div class="visual"><div class="mock"><div class="mockbar"></div><div class="mockline"></div><div class="mockline short"></div><div class="mockbox"></div></div></div><div class="project-info"><small>Concept project / Brand website</small><h3>Brand platform — Project 03</h3></div></article>
+        <article class="project"><div class="visual"><div class="mock"><div class="mockbar"></div><div class="mockline"></div><div class="mockline short"></div><div class="mockbox"></div></div></div><div class="project-info"><small>Concept project / Landing page</small><h3>Launch campaign — Project 04</h3></div></article>
+      </div>
+    </div></section>
+    <section id="about"><div class="wrap about">
+      <div class="about-copy"><div class="kicker">The studio / 03</div><h2 class="section-title">Good work is<br>never accidental.</h2><p>NEXORA is an independent digital studio focused on making the web more useful, more intuitive and more expressive. We combine thoughtful design with practical development to turn complex ideas into clear online experiences.</p><p>Small by design. Detail-oriented by nature. Focused on work that makes a difference.</p></div>
+      <div class="principles"><div class="principle"><strong>Clarity over noise</strong><span>Simple decisions. Strong communication.</span></div><div class="principle"><strong>Purposeful design</strong><span>Every element earns its place.</span></div><div class="principle"><strong>Built for people</strong><span>Useful experiences come first.</span></div><div class="principle"><strong>Always evolving</strong><span>Learn, refine, improve.</span></div></div>
+    </div></section>
+    <section id="contact"><div class="wrap"><div class="contact"><div><div class="kicker">Have a project in mind?</div><h2>Let's make it<br>matter.</h2><p>Tell us what you're working on. Share the idea, the challenge or just the starting point — we'll take it from there.</p></div><a class="btn primary" href="mailto:hello@yourdomain.com?subject=Project%20inquiry">Get in touch ↗</a></div></div></section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="#home"><span class="mark">N</span>NEXORA</a><span>© <span id="year"></span> NEXORA. All rights reserved.</span><div class="footer-links"><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
